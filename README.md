@@ -1,7 +1,7 @@
 # Lazle-Style-Gestion-Joyeria
 # Nombre del proyecto
 
-Descripción breve de qué hace y por qué existe.
+rtfxjnhgfc
 
 ## Características
 
